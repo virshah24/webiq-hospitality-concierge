@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haven & Pine | Your stay, thoughtfully planned</title>
+<script>
+  (() => {
+    const param = new URLSearchParams(window.location.search).get("clawpilotTheme");
+    const theme =
+      param || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    document.documentElement.setAttribute("data-theme", theme);
+  })();
+</script>
+<style>
+:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+*{box-sizing:border-box}body{margin:0;background:var(--cp-bg);color:var(--cp-text);font-family:"Segoe UI",Aptos,Calibri,-apple-system,BlinkMacSystemFont,sans-serif;font-size:15px;line-height:1.55}button,input,select,textarea{font:inherit}button,a,input,select,textarea{outline-offset:4px}button{cursor:pointer}header{border-bottom:1px solid var(--cp-border);background:var(--cp-bg-elevated)}.topbar{max-width:1264px;margin:auto;padding:20px 36px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:12px}.logo{display:grid;place-items:center;width:40px;height:40px;background:var(--cp-accent-soft);color:var(--cp-accent);border:1px solid var(--cp-border);border-radius:10px;font-size:24px}.brand strong{font-family:Georgia,serif;font-size:22px;font-weight:500;letter-spacing:1px}.brand small{display:block;color:var(--cp-text-muted);font-size:10px;text-transform:uppercase;letter-spacing:2px}.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--cp-border);border-radius:10px;padding:6px 12px;color:var(--cp-text-muted);font-size:12px}.dot{width:7px;height:7px;border-radius:50%;background:var(--cp-warning)}.connected .dot{background:var(--cp-success)}main{max-width:1264px;margin:auto;padding:44px 36px}.eyebrow{text-transform:uppercase;font-size:11px;letter-spacing:2px;font-weight:600;color:var(--cp-accent)}h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(34px,4vw,48px);line-height:1.15;margin:12px 0 16px;letter-spacing:-1px}h1 em{color:var(--cp-accent);font-weight:400}.intro{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:32px}.intro p{max-width:600px;color:var(--cp-text-muted);margin:0}.intro .edition{font-size:12px;text-align:right;min-width:160px;color:var(--cp-text-soft)}.layout{display:grid;grid-template-columns:340px minmax(0,1fr);gap:24px;align-items:start}.card{background:var(--cp-surface);border:1px solid var(--cp-border);border-radius:16px;padding:24px}.sidebar{display:grid;gap:16px}h2{font-size:18px;font-weight:600;margin:0 0 16px}h3{font-size:14px;margin:0 0 8px}label{display:block;font-size:12px;font-weight:600;margin:16px 0 6px}label:first-child{margin-top:0}select,input[type=date]{width:100%;padding:10px 12px;border:1px solid var(--cp-border);background:var(--cp-bg-elevated);color:var(--cp-text);border-radius:10px}select{font-size:14px}.dates{display:grid;grid-template-columns:1fr 1fr;gap:8px}.dates input{font-size:12px;padding:10px 6px}.quiet{color:var(--cp-text-muted);font-size:12px}.mini-label{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;color:var(--cp-text-muted);margin-bottom:8px}.shortcuts{display:flex;gap:8px;margin-top:12px}.shortcuts button{background:var(--cp-surface);border:1px solid var(--cp-border);color:var(--cp-text-muted);border-radius:10px;font-size:11px;padding:6px 8px}.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 16px}.tab{background:var(--cp-bg-elevated);border:1px solid var(--cp-border);border-radius:10px;padding:10px 4px;color:var(--cp-text-muted);font-size:13px}.tab.active{border-color:var(--cp-accent);color:var(--cp-accent);background:var(--cp-accent-soft)}.method{background:var(--cp-bg-elevated)}.method p{font-size:12px;color:var(--cp-text-muted);margin:8px 0}.step{display:flex;align-items:center;gap:12px;margin:16px 0;font-size:12px}.step span{font-size:11px;display:grid;place-items:center;width:24px;height:24px;border:1px solid var(--cp-border);border-radius:50%;color:var(--cp-accent)}.content{display:grid;gap:20px}.ask-head{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:16px}.ask-head h2{margin:0}.ask-head span{font-size:11px;color:var(--cp-text-muted)}textarea{display:block;width:100%;min-height:112px;resize:vertical;border:1px solid var(--cp-border);border-radius:10px;background:var(--cp-bg-elevated);color:var(--cp-text);padding:16px;font-size:16px;line-height:1.5}.ask-footer{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:16px}.primary{background:var(--cp-accent);color:var(--cp-accent-fg);border:0;border-radius:10px;padding:12px 20px;font-weight:600;white-space:nowrap}.primary:hover{background:var(--cp-accent-hover)}button:disabled{opacity:.55;cursor:not-allowed}.examples{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.example{background:var(--cp-surface);color:var(--cp-text-muted);border:1px solid var(--cp-border);border-radius:10px;padding:6px 10px;font-size:12px}.empty{padding:40px 32px;text-align:center;border-style:dashed;background:var(--cp-bg-elevated)}.empty-symbol{display:inline-grid;place-items:center;width:56px;height:56px;border-radius:16px;background:var(--cp-accent-soft);color:var(--cp-accent);font-size:28px;margin-bottom:16px}.empty h2{font-family:Georgia,serif;font-size:26px;font-weight:400;margin:0 0 12px}.empty p{color:var(--cp-text-muted);max-width:440px;margin:auto;font-size:14px}.features{display:flex;justify-content:center;gap:24px;margin-top:28px;font-size:11px;color:var(--cp-text-soft)}.result-title{font-family:Georgia,serif;font-weight:400;font-size:28px;line-height:1.2;margin:12px 0}.result-summary{font-size:14px;color:var(--cp-text-muted)}.result-meta{font-size:11px;color:var(--cp-text-soft);border-top:1px solid var(--cp-border);padding-top:12px;margin-top:20px}.forecast{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:20px}.day{border:1px solid var(--cp-border);background:var(--cp-bg-elevated);border-radius:10px;padding:14px}.day .date{font-size:12px;font-weight:600}.day .temp{font-size:24px;margin:8px 0}.day .condition{font-size:12px;color:var(--cp-text-muted);min-height:36px}.day .badge{display:inline-block;font-size:10px;font-weight:600;margin-top:12px;color:var(--cp-accent)}.day .reason{font-size:11px;color:var(--cp-text-muted);margin:8px 0 0}.source{display:block;padding:10px 12px;border:1px solid var(--cp-border);border-radius:10px;color:var(--cp-link);text-decoration:none;font-size:12px;margin-top:8px;overflow-wrap:anywhere}.source:hover{text-decoration:underline}.notice{border-left:3px solid var(--cp-warning);background:var(--cp-bg-elevated);padding:12px 16px;font-size:12px;margin:16px 0}.error{border-color:var(--cp-danger);color:var(--cp-danger)}.error:empty{display:none}.hidden{display:none!important}.loading{animation:pulse 1.4s ease-in-out infinite}@keyframes pulse{50%{opacity:.4}}details{margin-top:20px;font-size:12px;color:var(--cp-text-muted)}summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-family:Consolas,"Courier New",Courier,monospace;font-size:11px}.web-context{white-space:pre-wrap;max-height:200px;overflow:auto}footer{margin-top:32px;padding-top:20px;border-top:1px solid var(--cp-border);display:flex;justify-content:space-between;gap:16px;font-size:11px;color:var(--cp-text-soft)}a{color:var(--cp-link)}@media(max-width:850px){.layout{grid-template-columns:1fr}.sidebar{grid-template-columns:1fr 1fr}.intro .edition{display:none}}@media(max-width:560px){main{padding:28px 16px}.topbar{padding:16px}.brand strong{font-size:18px}.sidebar{grid-template-columns:1fr}.method{display:none}.card{padding:20px}.ask-footer{align-items:stretch;flex-direction:column}.features{gap:12px}.intro{margin-bottom:24px}footer{flex-direction:column}.pill{font-size:10px;padding:6px 8px}}
+input[type=text]{width:100%;padding:10px 12px;border:1px solid var(--cp-border);background:var(--cp-bg-elevated);color:var(--cp-text);border-radius:10px;font-size:14px}
+.city-choice{display:block;width:100%;text-align:left;margin-top:8px}.destination-label{margin-bottom:16px;font-size:13px;font-weight:600;color:var(--cp-accent)}
+</style>
+</head>
+<body>
+<header><div class="topbar"><div class="brand"><div class="logo" aria-hidden="true">⌁</div><div><strong>HAVEN & PINE</strong><small>The thoughtful stay collection</small></div></div><div class="pill" id="connection"><span class="dot"></span><span id="connectionText">Checking WebIQ…</span></div></div></header>
+<main>
+<div class="intro"><div><div class="eyebrow">Your personal resort concierge</div><h1>A little local insight.<br>A <em>better kind of stay.</em></h1><p>From your next golf lesson to dinner under the stars, make plans with the weather in mind—not a second guess.</p></div><div class="edition">Customer experience prototype<br>Powered by Microsoft WebIQ</div></div>
+<div class="layout">
+<aside class="sidebar">
+<section class="card"><div class="mini-label">Make yourself at home</div><h2>Your stay</h2><label for="resort">Resort preset</label><select id="resort" disabled><option>Loading destinations…</option></select><label for="customCity">Or enter another city</label><input id="customCity" type="text" maxlength="100" placeholder="e.g. Miami, FL or London, UK" aria-describedby="cityHelp"><p class="quiet" id="cityHelp">An entered city overrides the preset and question. Leave blank to use a city mentioned in your question, or the resort preset.</p><p class="quiet" id="location">Fictional resorts · Real destinations</p><label>What are you planning?</label><div class="tabs" role="group" aria-label="Activity"><button type="button" class="tab active" id="golf" aria-pressed="true">⚑ Golf lessons</button><button type="button" class="tab" id="dining" aria-pressed="false">♧ Dinner plans</button></div><div class="dates"><div><label for="start">From</label><input id="start" type="date" required></div><div><label for="end">Through</label><input id="end" type="date" required></div></div><div class="shortcuts"><button id="week" type="button">Rest of this week</button><button id="weekend" type="button">This weekend</button></div><p class="quiet">Up to 7 days, in the destination's local time. The dates above determine your recommendation window. Forecast coverage may be shorter.</p></section>
+<section class="card method"><div class="mini-label">Behind the recommendation</div><div class="step"><span>1</span>WebIQ retrieves weather evidence</div><div class="step"><span>2</span>Clear rules assess outdoor comfort</div><div class="step"><span>3</span>You get guidance with source links</div><p>No invented forecasts. No reservation claims. Missing evidence stays missing.</p></section>
+</aside>
+<div class="content">
+<section class="card"><form id="form"><div class="ask-head"><h2>How can we help you unwind?</h2><span>Ask your concierge</span></div><label class="hidden" for="question">Your question</label><textarea id="question" maxlength="500" required>Should I book my golf lessons later this week considering the weather in Alpharetta, GA?</textarea><div class="ask-footer"><span class="quiet">Try “Should we dine outside in Miami, FL?”<br>Or enter a city in the destination field.</span><button class="primary" id="submit" disabled>Find my best options ↗</button></div><div class="examples"><button class="example" type="button" id="exampleGolf">Find a good day for golf</button><button class="example" type="button" id="exampleDinner">Inside or outside this weekend?</button></div></form><div id="error" class="notice error" role="alert"></div><div id="cityChoices" aria-label="Matching city choices"></div></section>
+<section id="empty" class="card empty"><div class="empty-symbol" aria-hidden="true">☼</div><h2>Good plans start with a little insight.</h2><p>Choose your resort and dates, then ask about golf or dinner. Your live forecast and a practical recommendation will appear here.</p><div class="features"><span>Live weather evidence</span><span>Source-backed</span><span>Resort-aware</span></div></section>
+<section id="loading" class="card hidden" role="status"><div class="eyebrow loading">Checking the skies for you…</div><p class="quiet">Resolving your destination and retrieving WebIQ weather evidence, with a focused lookup if needed. This can take up to 45 seconds.</p></section>
+<section id="result" class="card hidden" aria-live="polite"></section>
+</div></div>
+<footer><span>Haven & Pine Collection · Fictional hospitality brand · Live-integration prototype</span><span>Decision support only · No bookings are placed · <a href="https://learn.microsoft.com/en-us/web-iq/reference/auto" target="_blank" rel="noopener noreferrer">About WebIQ</a></span></footer>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+let resorts = [], activity = 'golf', configured = false, busy = false, destinationId, resolvedDestination;
+function node(tag, text, className) {
+  const el = document.createElement(tag);
+  if (text !== undefined) el.textContent = text;
+  if (className) el.className = className;
+  return el;
+}
+function addDays(date, count) {
+  const d = new Date(date + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + count); return d.toISOString().slice(0,10);
+}
+function resort() { return resolvedDestination ?? resorts.find(r => r.id === $('resort').value); }
+function clearResult() { $('result').replaceChildren(); $('result').classList.add('hidden'); $('empty').classList.remove('hidden'); $('error').textContent = ''; $('cityChoices').replaceChildren(); }
+function resetDestination() {
+  destinationId = undefined; resolvedDestination = undefined; clearResult();
+  $('location').textContent = 'The destination will be resolved before the weather lookup.';
+  const today = new Date().toISOString().slice(0,10);
+  for (const id of ['start','end']) { $(id).min = addDays(today,-1); $(id).max = addDays(today,15); }
+}
+function applyDestination(destination) {
+  resolvedDestination = destination;
+  destinationId = destination.id.startsWith('city-') ? destination.id : undefined;
+  $('location').textContent = 'Using: ' + destination.city + ' · ' + destination.timeZone;
+  for (const id of ['start','end']) { $(id).min = destination.today; $(id).max = addDays(destination.today,14); }
+}
+function setActivity(value) {
+  activity = value;
+  for (const id of ['golf','dining']) { $(id).classList.toggle('active', id === value); $(id).setAttribute('aria-pressed', String(id === value)); }
+  clearResult();
+}
+function setDates(weekend) {
+  const r = resort(); if (!r) return;
+  const day = new Date(r.today + 'T12:00:00Z').getUTCDay();
+  const saturday = addDays(r.today, (6 - day + 7) % 7);
+  $('start').value = weekend ? (day === 0 ? r.today : saturday) : r.today;
+  $('end').value = weekend ? (day === 0 ? r.today : addDays(saturday, 1)) : addDays(r.today, (7 - day) % 7);
+  clearResult();
+}
+function refreshResort() {
+  destinationId = undefined; resolvedDestination = undefined; $('customCity').value = '';
+  const r = resort();
+  $('location').textContent = r.city + ' · ' + r.timeZone;
+  for (const id of ['start','end']) { $(id).min = r.today; $(id).max = addDays(r.today,14); }
+  setDates(false);
+  updateQuestion();
+}
+function updateQuestion() {
+  const r = resort(); if (!r) return;
+  const city = $('customCity').value.trim() || r.city;
+  $('question').value = activity === 'golf'
+    ? `Should I book my golf lessons during the selected dates considering the weather in ${city}?`
+    : `Should we book dinner inside or outside during the selected dates in ${city}?`;
+}
+function addSources(parent, citations) {
+  for (const source of citations) {
+    const a = node('a', source.title + ' ↗', 'source'); a.href = source.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; parent.append(a);
+  }
+}
+function render(data) {
+  const root = $('result'); root.replaceChildren();
+  root.append(node('div','Weather for ' + data.destination.city,'destination-label'));
+  root.append(node('div', 'YOUR STAY, THOUGHTFULLY PLANNED', 'eyebrow'), node('h2',data.title,'result-title'), node('p',data.summary,'result-summary'));
+  if (!data.weatherReturned) root.append(node('div','WebIQ did not return structured weather for this destination, including after a focused weather lookup. Please try again later. Web text below is not a verified forecast.','notice'));
+  if (data.weatherReturned && !data.forecastReturned) root.append(node('div','WebIQ returned weather information but no daily forecast for your selected dates, including after a focused weather lookup. Try nearer dates or check again later.','notice'));
+  if (data.freshness !== 'recent') root.append(node('div',data.freshness === 'stale' ? 'Source observation is stale or inconsistent. Refresh before making plans.' : 'Source observation time unavailable. Retrieved now does not necessarily mean observed now.','notice'));
+  for (const alert of data.alerts) {
+    const box = node('div',undefined,'notice'); box.append(node('strong',`${alert.name} · ${alert.severity}`),node('p',alert.description));
+    if (alert.url) addSources(box,[{title:'Official alert guidance',url:alert.url}]); root.append(box);
+  }
+  const grid = node('div',undefined,'forecast');
+  for (const day of data.days) {
+    const card = node('article',undefined,'day');
+    const date = new Intl.DateTimeFormat('en-US',{weekday:'short',month:'short',day:'numeric',timeZone:'UTC'}).format(new Date(day.date+'T12:00:00Z'));
+    card.append(node('div',date,'date'),node('div',day.high === null ? '—' : `${Math.round(day.high)}°F`,'temp'),node('div',day.condition,'condition'),node('div',`Precipitation: ${day.rain === null ? 'not supplied' : day.rain+'%'}`,'quiet'));
+    if (day.low !== null) card.append(node('div',`Overnight low: ${Math.round(day.low)}°F`,'quiet'));
+    const labels = {favorable:'PROMISING · TENTATIVE',caution:'COMFORT CAUTION',avoid:'PREFER INDOORS / DEFER',unknown:'NOT ENOUGH DATA'};
+    card.append(node('span',labels[day.status],'badge'));
+    for (const reason of day.reasons) card.append(node('p',reason,'reason')); grid.append(card);
+  }
+  root.append(grid);
+  const sources = node('div'); sources.append(node('h3','Weather evidence & attribution'));
+  sources.style.marginTop = '24px'; addSources(sources,data.citations);
+  if (!data.citations.length) sources.append(node('p','No weather citation was supplied by WebIQ. Independently verify before making plans.','quiet'));
+  root.append(sources);
+  const details = node('details'); details.append(node('summary','How this recommendation was made'));
+  if (data.weatherLookupRetried) details.append(node('p','The first lookup did not include a matching forecast for your dates. A second, weather-only WebIQ lookup was requested for the selected destination. Both lookups share a 35-second timeout.'));
+  details.append(node('p','This prototype uses deterministic rules, not an LLM-generated answer: precipitation ≥40% or hazardous conditions favor indoors/deferral; daily highs outside 55–95°F or dining overnight lows below 60°F trigger comfort caution. Missing values are never treated as zero. Wind and dinner-hour conditions still require confirmation. Forecasts are not guarantees.'));
+  details.append(node('p','An explicit city overrides the question and resort preset. Otherwise, a city after “in,” “near,” or “weather for” in your question is resolved before lookup. Ambiguous city names require a choice. Activity and date controls determine the evaluation; this is not a general-purpose chatbot.'));
+  if (data.destination.id.startsWith('city-')) {
+    const attribution = node('p','City coordinates and time zone: ');
+    const link = node('a','Open-Meteo Geocoding / GeoNames'); link.href='https://open-meteo.com/en/docs/geocoding-api'; link.target='_blank'; link.rel='noopener noreferrer'; attribution.append(link); details.append(attribution);
+  }
+  details.append(node('p','Weather alerts are conservatively applied to the selected window; check the official alert for precise timing. Observation freshness is not a forecast issuance timestamp.'));
+  for (const item of data.context) { details.append(node('h3','Additional retrieved web context (not concierge advice)'),node('p',item.text,'web-context')); addSources(details,item.citations); }
+  if (data.traceId) details.append(node('pre','WebIQ trace: '+data.traceId));
+  root.append(details,node('div',`${data.location} · Retrieved ${new Date(data.retrievedAt).toLocaleString()}${data.observedAt ? ' · Source observation: '+data.observedAt : ''} · Temperatures displayed in °F`,'result-meta'));
+  $('empty').classList.add('hidden'); root.classList.remove('hidden');
+}
+for (const id of ['golf','dining']) $(id).onclick = () => { setActivity(id); updateQuestion(); };
+$('resort').onchange = refreshResort;
+$('week').onclick = () => setDates(false);
+$('weekend').onclick = () => setDates(true);
+for (const id of ['start','end','question']) $(id).addEventListener('input',clearResult);
+$('question').addEventListener('input',resetDestination);
+$('customCity').addEventListener('input',resetDestination);
+$('exampleGolf').onclick = () => { setActivity('golf'); setDates(false); updateQuestion(); };
+$('exampleDinner').onclick = () => { setActivity('dining'); setDates(true); updateQuestion(); };
+$('form').onsubmit = async event => {
+  event.preventDefault(); if (busy || !configured) return;
+  if ($('end').value < $('start').value || $('end').value > addDays($('start').value,6)) { $('error').textContent = 'Choose a date range of 1–7 days in chronological order.'; return; }
+  const input = {resortId:$('resort').value,customCity:$('customCity').value,destinationId,activity,startDate:$('start').value,endDate:$('end').value,question:$('question').value};
+  clearResult(); busy = true;
+  const controls = [...document.querySelectorAll('button,input,select,textarea')];
+  controls.forEach(el => el.disabled = true);
+  $('empty').classList.add('hidden'); $('loading').classList.remove('hidden');
+  try {
+    const response = await fetch('/api/concierge',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(input)});
+    const data = await response.json();
+    if (data.destination) applyDestination(data.destination);
+    if (!response.ok) {
+      if (response.status === 410) { destinationId = undefined; resolvedDestination = undefined; }
+      if (data.destinations?.length) {
+        for (const destination of data.destinations) {
+          const button = node('button',destination.city,'example city-choice'); button.type = 'button';
+          button.onclick = () => {
+            applyDestination({...destination,today:new Intl.DateTimeFormat('en-CA',{timeZone:destination.timeZone,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date())});
+            $('form').requestSubmit();
+          };
+          $('cityChoices').append(button);
+        }
+      }
+      throw new Error(data.error || 'The request failed.');
+    }
+    render(data);
+  } catch (error) {
+    $('error').textContent = error.message; $('empty').classList.remove('hidden');
+  } finally { busy = false; controls.forEach(el => el.disabled = false); $('loading').classList.add('hidden'); }
+};
+async function initialize() {
+  try {
+    const response = await fetch('/api/status'); if (!response.ok) throw new Error('Could not check the local server connection.');
+    const status = await response.json(); configured = status.configured; resorts = status.resorts;
+    $('resort').replaceChildren(...resorts.map(r => {const option=node('option',r.name+' · '+r.city);option.value=r.id;return option;}));
+    $('resort').disabled = false; refreshResort();
+    $('connectionText').textContent = configured ? 'WebIQ connected' : 'WebIQ setup needed';
+    $('connection').classList.toggle('connected',configured); $('submit').disabled = !configured;
+    if (!configured) $('error').textContent = 'Live weather is not connected yet. Run .\\start.ps1 in the app folder and enter a rotated WebIQ API key, then refresh this page. No sample weather is shown.';
+  } catch (error) { $('connectionText').textContent='Connection unavailable'; $('error').textContent=error.message; }
+}
+initialize();
+</script>
+</body>
+</html>
